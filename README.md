@@ -154,6 +154,18 @@ A continuación, se encuentra el video demostrativo del funcionamiento de la API
 
 [Ver demostración de la API](https://drive.google.com/file/d/1NHgPX7wp13Y0dGhluYEgbBS1Sh1IWHH6/view?usp=sharing)
 
+
+## Frontend
+
+El proyecto cuenta con una aplicación frontend desarrollada con **React y Vite**, que permite interactuar con la API REST para gestionar artículos y categorías mediante una interfaz web.
+
+El frontend se encuentra en un repositorio independiente:
+
+**[Repositorio Frontend - Gestión de Artículos y Categorías](https://github.com/marconovas/CursoBackendJava-front.git)**
+
+Para conocer más detalles sobre su instalación, configuración y funcionalidades, consultar el README del repositorio correspondiente.
+
+
 ## Autor
 
 Proyecto desarrollado como parte de una actividad práctica de formación en desarrollo backend Java.
